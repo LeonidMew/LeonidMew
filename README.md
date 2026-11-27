@@ -4,7 +4,7 @@
 
 Building reliable web applications, data-driven platforms, and intelligent backend solutions.
 
-![Profile Banner](./assets/profile-banner.png)
+![Profile Banner](./assets/profile-banner-1.png)
 
 ---
 
